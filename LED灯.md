@@ -8,7 +8,7 @@ BlockPi使用BCM编码对GPIO端口进行控制。
 
 
 
-# LED
+# LED灯
 
 ![](https://raw.githubusercontent.com/alienzhangyw/BlockPi/master/2020/01/27-16-11-20-LED.png)
 
@@ -20,7 +20,7 @@ BlockPi使用BCM编码对GPIO端口进行控制。
 
 将LED的正极连接在一个GPIO端口，负极接GND。
 
-## 闪烁的LED
+## 闪烁的小灯
 
 ![](https://raw.githubusercontent.com/alienzhangyw/BlockPi/master/2020/01/27-16-22-46-LED_zh_1.png)
 
