@@ -22,7 +22,7 @@ The lamp won't light up in the day when it's bright, but will light up for a few
 
 See the video below:
 
-
+<https://video.zhihu.com/video/1210300305264504832>
 
 *PS: The sound sensor in this tutorial outputs 0 when there is loud sound, the light sensor outputs 0 when it's bright.*
 
@@ -34,4 +34,4 @@ BlockPi also support **HC-SR04 ultrasonic distance sensor**. For example, you ca
 
 See the video below:
 
-
+<https://video.zhihu.com/video/1210300741636005888>
