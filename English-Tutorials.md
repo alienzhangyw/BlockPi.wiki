@@ -4,3 +4,4 @@ The basic introduction of Blockly blocks can be found [here](https://github.com/
 2. [LED](https://github.com/alienzhangyw/BlockPi/wiki/LED)
 3. [Button](https://github.com/alienzhangyw/BlockPi/wiki/Button)
 4. [Sensors](https://github.com/alienzhangyw/BlockPi/wiki/Sensors)
+5. [Buzzer](https://github.com/alienzhangyw/BlockPi/wiki/Buzzer)
