@@ -9,6 +9,7 @@
 3. [Button](https://github.com/alienzhangyw/BlockPi/wiki/Button)
 4. [Sensors](https://github.com/alienzhangyw/BlockPi/wiki/Sensors)
 5. [Buzzer](https://github.com/alienzhangyw/BlockPi/wiki/Buzzer)
+6. [Sense HAT(1)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(1))
 </details>
 <details open>
   <summary><a href="https://github.com/alienzhangyw/BlockPi/wiki/%E4%B8%AD%E6%96%87%E6%95%99%E7%A8%8B">中文教程</a></summary>
@@ -18,4 +19,5 @@
 3. [按钮](https://github.com/alienzhangyw/BlockPi/wiki/%E6%8C%89%E9%92%AE)
 4. [传感器](https://github.com/alienzhangyw/BlockPi/wiki/%E4%BC%A0%E6%84%9F%E5%99%A8)
 5. [蜂鸣器](https://github.com/alienzhangyw/BlockPi/wiki/%E8%9C%82%E9%B8%A3%E5%99%A8)
+6. [Sense HAT扩展板(1)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT%E6%89%A9%E5%B1%95%E6%9D%BF(1))
 </details>
