@@ -6,4 +6,4 @@ The basic introduction of Blockly blocks can be found [here](https://github.com/
 4. [Sensors](https://github.com/alienzhangyw/BlockPi/wiki/Sensors)
 5. [Buzzer](https://github.com/alienzhangyw/BlockPi/wiki/Buzzer)
 6. [Sense HAT(1)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(1))
-7. [Sense HAT(1)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(2))
+7. [Sense HAT(2)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(2))
