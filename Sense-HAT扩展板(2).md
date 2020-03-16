@@ -29,3 +29,5 @@
 ![](https://raw.githubusercontent.com/alienzhangyw/BlockPi/master/2020/03/13-17-10-56-pingpong_zh_6.png)
 
 赶快自己试一下吧！你也可以增加更多功能，比如计分、难度改变等等……
+
+程序存档在[这里](https://github.com/alienzhangyw/BlockPi/raw/master/tutorials/pong.xml)（右键另存为）。
