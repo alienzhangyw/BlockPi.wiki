@@ -29,3 +29,5 @@ The whole program:
 ![](https://raw.githubusercontent.com/alienzhangyw/BlockPi/master/2020/03/13-17-44-00-pingpong_en_6.png)
 
 Try it yourself! You can add more features like points, levels...
+
+The save file is [here](https://github.com/alienzhangyw/BlockPi/raw/master/tutorials/pong.xml)(right-click then save-as).
