@@ -12,6 +12,7 @@
 6. [Sense HAT(1)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(1))
 7. [Sense HAT(2)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(2))
 8. [Sense HAT(3)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(3))
+9. [Sense HAT(4)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(4))
 </details>
 <details open>
   <summary><a href="https://github.com/alienzhangyw/BlockPi/wiki/%E4%B8%AD%E6%96%87%E6%95%99%E7%A8%8B">中文教程</a></summary>
@@ -24,4 +25,5 @@
 6. [Sense HAT扩展板(1)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT%E6%89%A9%E5%B1%95%E6%9D%BF(1))
 7. [Sense HAT扩展板(2)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT%E6%89%A9%E5%B1%95%E6%9D%BF(2))
 8. [Sense HAT扩展板(3)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT%E6%89%A9%E5%B1%95%E6%9D%BF(3))
+9. [Sense HAT扩展板(4)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT%E6%89%A9%E5%B1%95%E6%9D%BF(4))
 </details>
