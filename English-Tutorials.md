@@ -9,3 +9,4 @@ The basic introduction of Blockly blocks can be found [here](https://github.com/
 7. [Sense HAT(2)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(2))
 8. [Sense HAT(3)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(3))
 9. [Sense HAT(4)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(4))
+10. [Digital LED Display](https://github.com/alienzhangyw/BlockPi/wiki/Digital-LED-Display)
