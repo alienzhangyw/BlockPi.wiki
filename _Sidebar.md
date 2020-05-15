@@ -14,6 +14,7 @@
 8. [Sense HAT(3)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(3))
 9. [Sense HAT(4)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT(4))
 10. [Digital LED Display](https://github.com/alienzhangyw/BlockPi/wiki/Digital-LED-Display)
+11. [Camera](https://github.com/alienzhangyw/BlockPi/wiki/Camera)
 </details>
 <details open>
   <summary><a href="https://github.com/alienzhangyw/BlockPi/wiki/%E4%B8%AD%E6%96%87%E6%95%99%E7%A8%8B">中文教程</a></summary>
@@ -28,4 +29,5 @@
 8. [Sense HAT扩展板(3)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT%E6%89%A9%E5%B1%95%E6%9D%BF(3))
 9. [Sense HAT扩展板(4)](https://github.com/alienzhangyw/BlockPi/wiki/Sense-HAT%E6%89%A9%E5%B1%95%E6%9D%BF(4))
 10. [数码管](https://github.com/alienzhangyw/BlockPi/wiki/%E6%95%B0%E7%A0%81%E7%AE%A1)
+11. [摄像头](https://github.com/alienzhangyw/BlockPi/wiki/%E6%91%84%E5%83%8F%E5%A4%B4)
 </details>
